@@ -1,0 +1,92 @@
+/* Reset básico para garantir que tudo fique alinhado */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a2e; /* Azul escuro profundo */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px #00d4ff;
+    letter-spacing: 2px;
+}
+
+/* Container do Jogo */
+#game-container {
+    position: relative;
+    border: 4px solid #0f3460;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5), 0 0 15px #e94560;
+}
+
+/* Estilização do Canvas (Onde o jogo acontece) */
+canvas {
+    display: block;
+    background-color: #ff0000;
+    image-rendering: pixelated; /* Mantém os pixels nítidos */
+}
+
+/* Painel de Pontuação */
+.score-board {
+    font-size: 1.5rem;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #e94560; /* Rosa vibrante para destaque */
+}
+
+/* Instruções ou Botões */
+.controls {
+    margin-top: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Pequena animação para quando o jogo terminar (opcional, via JS) */
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(233, 69, 96, 0.9);
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+    display: none; /* Ativar via JavaScript */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
